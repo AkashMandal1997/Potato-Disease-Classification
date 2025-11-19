@@ -1,2 +1,2 @@
 # Potato-Disease-Classification
-AMachine Learning Project
+A Machine Learning Project
